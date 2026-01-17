@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HTML with Internal CSS</title>
+
+    <style>
+        body {
+            font-family: "Segoe UI", sans-serif;
+            background: #eef2f3;
+            margin: 0;
+            padding: 0;
+        }
+
+        header {
+            background: #6c5ce7;
+            color: white;
+            text-align: center;
+            padding: 25px;
+            font-size: 28px;
+            font-weight: bold;
+            box-shadow: 0 3px 12px rgba(0,0,0,0.2);
+        }
+
+        .container {
+            max-width: 800px;
+            background: white;
+            margin: 40px auto;
+            padding: 30px;
+            border-radius: 16px;
+            box-shadow: 0 6px 20px rgba(0,0,0,0.1);
+        }
+
+        .btn {
+            display: inline-block;
+            background: #6c5ce7;
+            color: white;
+            padding: 12px 24px;
+            text-decoration: none;
+            border-radius: 10px;
+            font-size: 18px;
+            transition: 0.3s;
+        }
+
+        .btn:hover {
+            background: #4b38c3;
+            transform: translateY(-3px);
+            box-shadow: 0 6px 18px rgba(0,0,0,0.2);
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        เว็บไซต์ตัวอย่างด้วย Internal CSS
+    </header>
+
+    <div class="container">
+        <h2>ยินดีต้อนรับ!</h2>
+        <p>นี่คือไฟล์ HTML ที่มี CSS อยู่ภายในไฟล์เดียว เหมาะสำหรับการทดสอบ การเรียนรู้ หรือโครงงานต่าง ๆ</p>
+        <a href="#" class="btn">ปุ่มตัวอย่าง</a>
+    </div>
+
+</body>
+</html>
+
